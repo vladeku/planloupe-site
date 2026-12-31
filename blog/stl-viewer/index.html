@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STL Viewer for iPhone, iPad and Mac · Planloupe</title>
+<meta name="description" content="Open an STL on iPhone, iPad or Mac, turn it with one finger and measure between any two points before you print. Works offline, nothing is uploaded.">
+<link rel="canonical" href="https://planloupe.app/blog/stl-viewer/">
+<meta name="apple-itunes-app" content="app-id=6851049779">
+<link rel="icon" href="/media/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="og:site_name" content="Planloupe">
+<meta property="og:url" content="https://planloupe.app/blog/stl-viewer/">
+<meta property="og:title" content="STL viewer for iPhone, iPad and Mac">
+<meta property="og:description" content="Open an STL on iPhone, iPad or Mac, turn it with one finger and measure between any two points before you print. Works offline, nothing is uploaded.">
+<meta property="og:image" content="https://planloupe.app/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css?v=4945d131">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "STL viewer for iPhone, iPad and Mac",
+      "description": "Open an STL on iPhone, iPad or Mac, turn it with one finger and measure between any two points before you print. Works offline, nothing is uploaded.",
+      "url": "https://planloupe.app/blog/stl-viewer/",
+      "mainEntityOfPage": "https://planloupe.app/blog/stl-viewer/",
+      "image": "https://planloupe.app/media/stl-mac.webp",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Vladimir Khuraskin"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Planloupe",
+          "item": "https://planloupe.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://planloupe.app/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "STL viewer for iPhone, iPad and Mac",
+          "item": "https://planloupe.app/blog/stl-viewer/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main class="guide">
+<header><a href="/"><img src="/media/icon.png" width="36" height="36" alt="">Planloupe</a></header>
+
+<h1>STL viewer for iPhone, iPad and Mac</h1>
+<p class="updated"><a href="/blog/">Blog</a> · <time datetime="2026-12-31">December 31, 2026</time></p>
+<p class="lead">Open an STL file, look at the part from every side and check its dimensions before you spend filament on it. Planloupe reads the model on your device, so it works offline.</p>
+<div class="get">
+<a href="https://apps.apple.com/app/id6851049779"><img src="/media/app-store.svg" width="156" height="52" alt="Download on the App Store"></a>
+<small>Needs iOS 26, or macOS 26 on M1 or later.</small>
+</div>
+<figure><img src="/media/stl-mac.webp" width="1800" height="1200" alt="A gear from an STL file in Planloupe on a Mac. An orange line across the teeth reads 78 millimeters."><figcaption>A gear measured across its teeth.</figcaption></figure>
+
+<h2>Open an STL file</h2>
+<ul>
+<li><b>On iPhone and iPad:</b> save the file to the Files app and find it in Planloupe under Browse, or tap Share in Mail or Messages and choose Planloupe. If the model came as a ZIP, tap the ZIP in Files first.</li>
+<li><b>On a Mac:</b> drop the file on the first window of Planloupe.</li>
+</ul>
+<p>Drag to turn the model. Text and binary STL files both open, with the colors some programs add to binary files. Models with millions of triangles open in seconds.</p>
+
+<h2>Measure an STL</h2>
+<ol>
+<li>Tap Measure. The panel shows the size of the whole model: width, depth and height.</li>
+<li>Choose Distance, Area or Angle.</li>
+<li>Touch and hold the model to aim with a loupe, or point and click on a Mac. Points snap to corners and edges.</li>
+</ol>
+<figure class="tall"><img src="/media/stl-iphone.webp" width="760" height="1651" loading="lazy" alt="The same gear on an iPhone, with the distance of 78 millimeters and its parts along X, Y and Z."><figcaption>The panel also gives the distance along X, Y and Z.</figcaption></figure>
+
+<h2>When the size looks wrong</h2>
+<p>An STL stores numbers without a unit. Planloupe takes them as millimeters, as most slicers do. If a part comes out 25.4 times too small, it was drawn in inches: tap the unit in the panel and set One Unit of This File Is to inches.</p>
+<p>Holes measure slightly small for another reason. An STL has no circles, only polygons with many short sides, so the distance between two opposite corners or edges can fall a little short of the true diameter.</p>
+
+<h2>What it doesn’t do</h2>
+<p>Planloupe doesn’t slice, repair or edit a model. It doesn’t open 3MF, OBJ or STEP files yet. For drawings, it is also a <a href="/blog/dwg-viewer-mac/">DWG and DXF viewer</a>.</p>
+
+<h2>Questions</h2>
+<h3>Can’t a Mac open STL files already?</h3>
+<p>Preview on a Mac shows an STL and lets you turn it. It doesn’t measure. If you only want to see the shape, Preview is enough.</p>
+<h3>Are my models uploaded?</h3>
+<p>No. Planloupe reads them on your device. The app goes online for purchases and for anonymous statistics, which the <a href="/privacy/">Privacy Policy</a> lists.</p>
+
+<p>Something doesn’t work? See the <a href="/support/">common questions</a> or write to <a href="mailto:support@planloupe.app">support@planloupe.app</a>.</p>
+<footer>
+<nav class="map" aria-label="Site map">
+<div><h2>Resources</h2><a href="/blog/">Blog</a><a href="/support/">Contact Us</a></div>
+<div><h2>Legal</h2><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>
+</nav>
+<small>DWG and AutoCAD are trademarks of Autodesk, Inc. Planloupe is an independent app and has no affiliation with Autodesk.</small>
+</footer>
+</main>
+</body>
+</html>
